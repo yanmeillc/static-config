@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "issued_at": "2026-11-17T06:36:47Z",
+  "version": 6,
+  "issued_at": "2026-12-28T03:42:12Z",
   "key_id": "ed25519-2026q4",
   "payload": {
     "entries": [
@@ -22,7 +22,7 @@
       },
       {
         "id": "gw-2",
-        "domain": "pangolin2.new.tg",
+        "domain": "gw2.yanmeiai.com",
         "port": 31429,
         "role": "gateway",
         "region": "ap-east",
@@ -30,7 +30,7 @@
       },
       {
         "id": "gw-3",
-        "domain": "pangolin1.new.tg",
+        "domain": "gw3.yanmeiai.com",
         "port": 20161,
         "role": "gateway",
         "region": "us-east",
@@ -46,5 +46,5 @@
       "builtin"
     ]
   },
-  "sig": "vqjh8dpI2GFMpRYyhFmbyKsD8zlBD+jh01HWSOIfip1VkjlfajTBdIn3KYIiINlfidsJsSZyJ9bchbHEwpBSAg=="
+  "sig": "YtRuTL+Z04/b6lcXVNQt4cYXMvAczwNbUtj3DWZvEHEpOQD+S8hy5BM2JpP+j6acuXzbKuWeBqrCXH+HnKmvDg=="
 }
